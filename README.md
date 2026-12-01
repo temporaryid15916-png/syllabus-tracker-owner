@@ -35,3 +35,4 @@ Dashboard কেবল overview RPC-এর মাধ্যমে account metadat
 ## গুরুত্বপূর্ণ
 
 Repository Public হলেও dashboard-এর private data সরাসরি public হয় না; access Supabase authentication ও database-side role checks দ্বারা নিয়ন্ত্রিত। তবে frontend source code public থাকবে। Supabase SQL/RPC security configuration ঠিকভাবে থাকা আবশ্যক।
+Deployment refresh
